@@ -1,0 +1,276 @@
+
+/* BODY */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff8f5;
+    color: #4b2e2e;
+}
+
+/* IMAGES */
+
+img {
+    max-width: 100%;
+    border-radius: 15px;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #fff1ed;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* NAVIGATION */
+
+nav a {
+    text-decoration: none;
+    color: #4b2e2e;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #b76e79;
+}
+
+/* HERO SECTION */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 70px 80px;
+}
+
+.hero-text {
+    width: 45%;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #b76e79;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.btn:hover {
+    background-color: #8f515b;
+}
+
+.hero-image {
+    width: 45%;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 20px;
+}
+
+/* WELCOME SECTION */
+
+.welcome {
+    text-align: center;
+    padding: 45px 100px;
+    background-color: #fce8e3;
+}
+
+.welcome h2 {
+    font-size: 30px;
+}
+
+.welcome p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* CUPCAKE SECTION */
+
+.cupcake {
+    display: flex;
+    width:30%;
+    height: auto;
+     margin: auto;
+    align-items: center;
+    justify-content: space-around;
+    background-color: pink;
+    padding: 30px;
+}
+
+.cupcake img {
+    width: 50%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.cupcake h2 {
+    color: brown;
+}
+
+.cupcake button {
+    background-color: brown;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+}
+
+/* MENU SECTION */
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(3, 230px);
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+    background-color: pink;
+}
+
+.card {
+    background-color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 10px;
+    display: block;
+}
+
+
+/* CONTACT NAVIGATION */
+
+.contact-nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #fff1ed;
+    padding: 15px;
+}
+
+.contact-nav a {
+    color: brown;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+.contact-nav a.active {
+    font-weight: bold;
+    border-bottom: 2px solid brown;
+}
+
+/* CONTACT PAGE */
+
+.contact-page {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #fff1ed;
+    padding: 30px;
+}
+
+.contact-left {
+    width: 50%;
+}
+
+.contact-left h1,
+.contact-left h2,
+.info h3 {
+    color: #60352c;
+}
+
+.contact-left p {
+    color: #60352c;
+}
+
+.info {
+    background-color: #f8dfd5;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.contact-right {
+    width: 50%;
+}
+
+.contact-right img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+/* CUSTOM ORDERS */
+
+.custom {
+    background-color: #f8d8d2;
+    text-align: center;
+    padding: 25px;
+    color: #60352c;
+}
+
+.custom a {
+    background-color: #60352c;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #60352c;
+    color: white;
+}
+
+/* MOBILE SCREEN */
+
+@media (max-width: 600px) {
+
+    .contact-page {
+        flex-direction: column;
+    }
+
+    .contact-left,
+    .contact-right {
+        width: 100%;
+    }
+
+    .menu {
+        grid-template-columns: 1fr;
+    }
+
+}
